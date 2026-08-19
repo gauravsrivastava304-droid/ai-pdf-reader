@@ -68,7 +68,3 @@ PINECONE_REGION=us-east-1
 npm run build
 npm start
 ```
-
-## Architecture and interview notes
-
-For a detailed explanation of the architecture, request flows, security decisions, trade-offs, scaling options, and interview questions, see [PROJECT_INTERVIEW_GUIDE.md](./PROJECT_INTERVIEW_GUIDE.md).
